@@ -5,7 +5,7 @@ questions=[
 
 ]
 for question in questions:
-    print(question[0])
+    print(question[90])
     print(f"{question[1]}")
     print(f"{question[2]}")
     print(f"{question[3]}")
